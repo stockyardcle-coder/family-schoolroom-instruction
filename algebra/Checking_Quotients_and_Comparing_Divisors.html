@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Division: Check the Quotient and Compare Divisors | Family Schoolroom</title>
+<link rel="icon" href="../schoolroom.svg" type="image/svg+xml">
+<style>*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#253245;font:19px/1.65 Georgia,serif}main{max-width:820px;margin:auto;padding:30px 22px}header{border-top:4px solid #203047;border-bottom:3px double #a48b55;padding:20px 0}small{letter-spacing:.12em;text-transform:uppercase}h1,h2,h3{line-height:1.2;color:#203047}h1{font-size:clamp(30px,5vw,44px)}section{margin:30px 0}a{color:#203047}aside,.lab{background:#fffdf7;border:1px solid #cfc5ad;padding:18px;border-radius:5px}.rule{border-left:5px solid #a48b55;padding:12px 18px;background:#fffdf7}.eq{font-size:clamp(19px,4vw,27px);text-align:center;margin:18px 0;overflow-wrap:anywhere}.choices{display:flex;flex-wrap:wrap;gap:10px}button{font:inherit;background:#203047;color:white;border:1px solid #203047;padding:8px 14px;border-radius:4px;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #a48b55;outline-offset:3px}input{font:inherit;max-width:100%;width:110px;padding:6px}output{display:block;margin:12px 0;font-weight:bold;min-height:1.5em}.good{color:#285d42}.bad{color:#8b302b}.strip{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.tile{border:1px solid #8a9bb0;background:#e1eaf1;padding:8px 14px;text-align:center;border-radius:4px}.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.3;margin:0 .25em}.frac span:first-child{border-bottom:1px solid currentColor;padding:0 .3em}.frac span:last-child{padding:0 .3em}.cancel{text-decoration:line-through;color:#9b302b}.remain{color:#285d42;font-weight:bold}li{margin:10px 0}footer{border-top:1px solid #a48b55;padding-top:12px;font-size:15px}details{padding:8px 0}summary{cursor:pointer;font-weight:bold}@media print{body{background:white}main{padding:0}button,input,.screen{display:none}section{break-inside:avoid}}
+[hidden]{display:none!important}
+@media print{main{max-width:none}nav,.screen,button,input{display:none!important}details{display:none}.lab{break-inside:auto}}
+</style>
+</head>
+<body><main>
+<nav><a href="../index.html">← Instruction Library</a></nav>
+<header><small>Family Schoolroom · Algebra</small>
+<h1>Division: Check the Quotient and Compare Divisors</h1>
+<p>Supplementary lesson · 10–12 minutes · Read, consider, practice, explain</p></header>
+<p>Have paper, a pencil, and your textbook ready. You will show how you got a number by substituting a value, check a quotient by multiplication, and explain what happens when the same positive total is divided into more equal groups.</p>
+<section><h2>I. Recall</h2>
+<p>In <strong>56 ÷ 7 = 8</strong>, 56 is the <strong>dividend</strong> (the total), 7 is the <strong>divisor</strong> (here, the number of equal groups), and 8 is the <strong>quotient</strong> (the amount in each group). Check by putting the groups back together: <strong>7 × 8 = 56</strong>.</p>
+</section>
+<section><h2>II. See what changes and what stays fixed</h2>
+<h3>Worked example 1: Show the substitution</h3>
+<p>Find <strong>11a</strong> when <strong>a = 4</strong>. The expression means 11 times <em>a</em>. Replace the letter with its given value, keeping multiplication in place:</p>
+<p class="eq">11a = 11 × 4 = 44</p>
+<p>Those three expressions tell the reader what you started with, which value you put in, and what calculation produced the answer. To check, reverse the multiplication: <strong>44 ÷ 4 = 11</strong>.</p>
+<h3>Worked example 2: Keep the dividend fixed</h3>
+<p>Imagine distributing <strong>56 counters</strong> equally. First divide them among 7 trays, then among 14 trays.</p>
+<table class="lab" style="width:100%;text-align:left;border-spacing:.5rem">
+<caption>Same total of 56 counters</caption>
+<thead><tr><th scope="col">Trays</th><th scope="col">Per tray</th><th scope="col">Check</th></tr></thead>
+<tbody><tr><td>7</td><td>8</td><td>7 × 8 = 56</td></tr><tr><td>14</td><td>4</td><td>14 × 4 = 56</td></tr></tbody>
+</table>
+<p>With twice as many trays, each tray gets half as much. If you kept 8 on each of 14 trays, you would need 112 counters, but the total is still only 56.</p>
+<p class="rule"><strong>Rule:</strong> With the same positive dividend, a larger positive divisor gives a smaller quotient. Ask yourself, “What stays fixed?” A different rule is needed if the dividend changes too.</p>
+</section>
+<section><h2>III. Guided practice</h2>
+<div class="lab"><p>In <strong>72 ÷ d</strong>, the divisor <em>d</em> changes from 6 to 9. The total stays 72. What happens to the quotient? Make a prediction before choosing.</p>
+<div class="choices screen" id="choices"><button type="button" data-verdict="larger">It gets larger</button><button type="button" data-verdict="smaller">It gets smaller</button><button type="button" data-verdict="same">It stays the same</button></div>
+<output id="feedback" class="screen" aria-live="polite"></output>
+<p>On paper, verify your prediction by calculating both quotients and multiplying each one by its divisor.</p>
+<noscript><p>Check after trying: 6 × 12 and 9 × 8 both make 72. The quotient gets smaller: 12 becomes 8.</p></noscript></div>
+</section>
+<section><h2>IV. Independent work</h2>
+<p>Leave the screen. Write each substitution or division, show the inverse check, and explain your reasoning. Return only to inspect your answers.</p>
+<ol>
+<li>Find <strong>13b</strong> when <strong>b = 3</strong>. Show the replacement of the letter and the check.</li>
+<li>Without calculating first, predict whether <strong>96 ÷ 8</strong> or <strong>96 ÷ 12</strong> is greater. Then calculate and check both quotients.</li>
+<li>A cabinet holds 84 identical packets. They can be arranged equally on 7 shelves or equally on 12 shelves. Someone claims that more shelves means more packets on each shelf. Explain the mistake, then find and check the number on each shelf in both arrangements.</li>
+</ol>
+<details><summary>Check only after completing your paper work</summary>
+<ol>
+<li>13b = 13 × 3 = 39, and 39 ÷ 3 = 13.</li>
+<li>96 ÷ 8 is greater because it divides the same total among fewer groups. The quotients are 12 and 8, respectively. Check: 8 × 12 = 96 and 12 × 8 = 96.</li>
+<li>The total stays at 84. On 7 shelves there are 12 per shelf (7 × 12 = 84); on 12 shelves there are 7 per shelf (12 × 7 = 84). More shelves spread the same packets more thinly.</li>
+</ol>
+<p>Keep your original work. Put any revision beside it and explain what changed.</p></details>
+</section>
+<section><h2>V. Recitation and application</h2>
+<p>Close the lesson. Explain aloud how multiplication checks division, and why adding more equal groups makes each group smaller when the total stays the same. Then return to your assigned textbook exercise and apply the method independently.</p>
+<p>Study reference: Harold R. Jacobs, <em>Elementary Algebra</em>, Revised Edition, Lesson 4, pp. 20–22, especially p. 21 and Set II. These are original examples, not publisher answers.</p>
+</section>
+<footer>Family Schoolroom · Original supplementary instruction · Version 2026-12-10.r1</footer>
+</main><script>
+const feedback = document.getElementById("feedback");
+const messages = {
+  larger: "Check what stays fixed. Suppose the larger divisor also gave a larger amount per group. Would putting the groups together still give only 72? Try again.",
+  smaller: "Correct. Six groups of 12 and nine groups of 8 both total 72. With more groups, each group gets less.",
+  same: "If the amount in each group stayed the same, adding groups would change the total. But 72 stays fixed. Try again."
+};
+document.querySelectorAll("#choices button").forEach(button => button.addEventListener("click", () => {
+  const answer = button.dataset.verdict;
+  feedback.className = answer === "smaller" ? "screen good" : "screen bad";
+  feedback.textContent = messages[answer];
+}));
+</script></body></html>
