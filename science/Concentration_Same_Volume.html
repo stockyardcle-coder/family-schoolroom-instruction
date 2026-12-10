@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concentration: Compare the Same Volume | Family Schoolroom</title>
+<link rel="icon" href="../schoolroom.svg" type="image/svg+xml">
+<style>*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#253245;font:19px/1.65 Georgia,serif}main{max-width:820px;margin:auto;padding:30px 22px}header{border-top:4px solid #203047;border-bottom:3px double #a48b55;padding:20px 0}small{letter-spacing:.12em;text-transform:uppercase}h1,h2,h3{line-height:1.2;color:#203047}h1{font-size:clamp(30px,5vw,44px)}section{margin:30px 0}a{color:#203047}aside,.lab{background:#fffdf7;border:1px solid #cfc5ad;padding:18px;border-radius:5px}.rule{border-left:5px solid #a48b55;padding:12px 18px;background:#fffdf7}.eq{font-size:clamp(19px,4vw,27px);text-align:center;margin:18px 0;overflow-wrap:anywhere}.choices{display:flex;flex-wrap:wrap;gap:10px}button{font:inherit;background:#203047;color:white;border:1px solid #203047;padding:8px 14px;border-radius:4px;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #a48b55;outline-offset:3px}input{font:inherit;max-width:100%;width:110px;padding:6px}output{display:block;margin:12px 0;font-weight:bold;min-height:1.5em}.good{color:#285d42}.bad{color:#8b302b}.strip{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.tile{border:1px solid #8a9bb0;background:#e1eaf1;padding:8px 14px;text-align:center;border-radius:4px}.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.3;margin:0 .25em}.frac span:first-child{border-bottom:1px solid currentColor;padding:0 .3em}.frac span:last-child{padding:0 .3em}.cancel{text-decoration:line-through;color:#9b302b}.remain{color:#285d42;font-weight:bold}li{margin:10px 0}footer{border-top:1px solid #a48b55;padding-top:12px;font-size:15px}details{padding:8px 0}summary{cursor:pointer;font-weight:bold}@media print{body{background:white}main{padding:0}button,input,.screen{display:none}section{break-inside:avoid}}
+[hidden]{display:none!important}
+@media print{main{max-width:none}nav,.screen,button,input{display:none!important}details{display:none}.lab{break-inside:auto}}
+
+figure{margin:18px 0}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.compare .tile{padding:10px}.compare strong{display:block}figcaption{margin-top:10px;font-size:.9em}a:focus-visible,summary:focus-visible{outline:3px solid #a48b55;outline-offset:4px}
+</style>
+</head>
+<body><main>
+<nav><a href="../index.html">← Instruction Library</a></nav>
+<header><small>Family Schoolroom · Physical Science</small>
+<h1>Concentration: Compare the Same Volume</h1>
+<p>Supplementary lesson · 12–15 minutes · Read, work on paper, explain</p></header>
+<p><strong>Goal:</strong> Compare mixtures by finding how much of one ingredient is in the same volume of each. Explain why an ingredient can be needed and still cause problems when its concentration is too high or too low. Have paper, a pencil, and your textbook ready. You do not need to mix anything.</p>
+<section><h2>I. Recall</h2>
+<p><strong>Mass</strong> is the amount of matter in a sample; in this lesson we measure the ingredient in grams (g). <strong>Volume</strong> is the space a mixture takes up; here we measure the whole mixture in liters (L). <strong>Concentration</strong> tells how much of a particular ingredient is present in a given volume of the mixture. A mixture with 8 g of an ingredient in 1 L has 8 grams per liter (8 g/L).</p>
+<p>Check before reading on: Which unit describes the mass of the ingredient? Which describes the volume of the whole mixture?</p>
+</section>
+<section><h2>II. Understand the principle</h2>
+<p class="rule"><strong>Compare equal volumes.</strong> If the samples are different sizes, divide the ingredient’s mass by the mixture’s volume to find grams per liter. Then compare the two amounts in one liter.</p>
+<h3>Worked example: powdered fruit drink</h3>
+<p>Pitcher A contains 36 g of powder in 3 L of finished drink. Pitcher B contains 20 g of the same powder in 1 L. Which drink contains more powder in a one-liter serving?</p>
+<ol><li>Compare the <em>same ingredient</em> in both pitchers: the powder.</li><li>Find the amount in one liter. For A, divide 36 g by 3 L to get 12 g/L. For B, divide 20 g by 1 L to get 20 g/L.</li><li>B is more concentrated. A has more powder in the <em>whole pitcher</em>, but B has more powder in an <em>equal-sized serving</em>.</li></ol>
+<figure><div class="compare"><div class="tile"><strong>1 L from pitcher A</strong>12 g of powder</div><div class="tile"><strong>1 L from pitcher B</strong>20 g of powder</div></div><figcaption>Equal volume, different mass of the same ingredient.</figcaption></figure>
+<h3>Why the amount per liter matters</h3>
+<p>Imagine a classroom model where a plant needs a dissolved nutrient. The model gives a suitable range of 2–4 g/L. At 1 g/L the mixture is below that range; at 6 g/L it is above it. The nutrient can be useful within the range even though too little or too much is unsuitable. These numbers are invented for practice, not directions for growing plants.</p>
+</section>
+<section><h2>III. Guided practice</h2>
+<div class="lab"><p><strong>Compare:</strong> Mixture P has 18 g of dye in 3 L. Mixture Q has 14 g of the same dye in 2 L. Which is more concentrated? Work out both amounts per liter before choosing.</p>
+<div class="choices screen" id="compare-choices"><button type="button" data-answer="p">Mixture P</button><button type="button" data-answer="q">Mixture Q</button><button type="button" data-answer="same">Same concentration</button></div>
+<output id="compare-feedback" class="screen" aria-live="polite"></output>
+<p><strong>Apply:</strong> In the plant model, two samples each contain 6 g of nutrient. One has a volume of 1 L, the other 2 L. Which sample is in the model’s suitable range of 2–4 g/L?</p>
+<div class="choices screen" id="range-choices"><button type="button" data-answer="one">The 1 L sample</button><button type="button" data-answer="two">The 2 L sample</button><button type="button" data-answer="both">Both samples</button></div>
+<output id="range-feedback" class="screen" aria-live="polite"></output>
+<noscript><p>Write both explanations on paper. Divide grams by liters in each case. Compare the rates in the first question and compare each rate with the model’s range in the second.</p></noscript></div>
+</section>
+<section><h2>IV. Independent work</h2>
+<p>Step away from the screen. On paper, show one calculation or comparison for each question and finish with a sentence that includes the units.</p>
+<ol><li>Two 2 L samples contain 10 g and 16 g of the same dye. Which is more concentrated? State each amount in g/L.</li><li>One batch of drink has 24 g of powder in 3 L. Another has 18 g in 2 L. Which has more powder in the whole batch? Which has the greater concentration? Explain why the answers differ.</li><li>A fictional plant model gives a suitable range of 3–5 g/L of nutrient. Three equal 2 L samples contain 4 g, 8 g, and 12 g of nutrient. Classify each as too low, suitable, or too high. Explain why saying “the plant needs this nutrient” does not justify adding as much as possible.</li></ol>
+<details><summary>Check only after completing your paper work</summary>
+<ol><li>10 ÷ 2 = 5 g/L; 16 ÷ 2 = 8 g/L. The 16 g sample is more concentrated because the volumes are equal.</li><li>The 3 L batch contains more total powder (24 g rather than 18 g). Its rate is 8 g/L. The 2 L batch has the higher concentration at 9 g/L, so a liter of it contains more powder.</li><li>4 ÷ 2 = 2 g/L (too low); 8 ÷ 2 = 4 g/L (suitable); 12 ÷ 2 = 6 g/L (too high). An ingredient can be necessary within a suitable range; the same ingredient can be unsuitable at a higher concentration.</li></ol>
+<p>Keep your original answers. Write any revision separately and explain which step you changed.</p></details>
+</section>
+<section><h2>V. Recitation and application</h2>
+<p>Close the lesson. Explain why you cannot always compare just the grams in two mixtures and what you would do instead. Then explain how a substance can be needed in a suitable range yet be a problem above or below it.</p>
+<p>Return to the assigned reading and questions independently. In your revision, name the ingredient, state the comparison volume or explain the role of the suitable range, and keep your original response.</p>
+<p>Study reference: <cite>Exploring Creation with Physical Science</cite>, 2nd ed., Module 1, “Concentration,” pp. 17–20. The examples, model, exercises, and explanations here are original supplementary instruction.</p></section>
+<footer>Family Schoolroom · Original supplementary instruction · Version 2026-12-10.r1</footer>
+</main>
+<script>
+"use strict";
+function addReview(group, output, correct, messages) {
+  const feedback = document.getElementById(output);
+  document.querySelectorAll("#" + group + " button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const answer = button.dataset.answer;
+      feedback.className = "screen " + (answer === correct ? "good" : "bad");
+      feedback.textContent = messages[answer];
+    });
+  });
+}
+addReview("compare-choices", "compare-feedback", "q", {
+  p: "P has more dye in the whole sample. Divide each mass by its own volume to compare one liter from each.",
+  q: "Correct. P has 6 g/L and Q has 7 g/L. A liter of Q contains more dye.",
+  same: "The sample volumes are different. Find the mass per liter for each one and compare those results."
+});
+addReview("range-choices", "range-feedback", "two", {
+  one: "The 1 L sample has 6 g/L. Compare that number with the top of the model’s range, then check the other sample.",
+  two: "Correct. The 2 L sample has 3 g/L, inside the model’s range. The 1 L sample has 6 g/L, above the range.",
+  both: "The samples have the same ingredient mass but different volumes. Calculate and compare each rate with 2–4 g/L."
+});
+</script></body></html>
